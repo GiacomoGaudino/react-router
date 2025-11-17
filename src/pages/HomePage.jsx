@@ -5,7 +5,7 @@ import axios from "axios";
 import { Link } from "react-router-dom";
 
 export default function HomePage() {
-    const { favoriteProduct, handleToogle } = useContext(ProductContext);
+    const { favoriteProduct } = useContext(ProductContext);
     const [products, setProducts] = useState([]);
 
 

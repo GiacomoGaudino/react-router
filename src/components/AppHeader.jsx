@@ -19,6 +19,11 @@ export default function AppHeader() {
             id: 3,
             text: 'About',
             path: '/about'
+        },
+        {
+            id: 4,
+            text: 'Piano Copilot Pro',
+            path: '/subscription'
         }
     ]
 
